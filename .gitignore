@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.python-version
+.env
+.env.*
+config.json
+*.log
+
+gradio-verification.png
